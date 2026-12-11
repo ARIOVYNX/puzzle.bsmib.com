@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://puzzle.bsmib.com/sitemap.xml

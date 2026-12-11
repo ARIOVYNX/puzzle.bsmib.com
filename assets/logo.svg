@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BSMIB">
+  <rect width="64" height="64" rx="16" fill="#3b1890"/>
+  <path d="M32 10 52 21 32 32 12 21Z" fill="#ffc94d"/>
+  <path d="M12 21 32 32V55L12 44Z" fill="#ff4f8b"/>
+  <path d="M52 21 32 32V55L52 44Z" fill="#7c3aed"/>
+  <path d="M32 10 52 21V44L32 55 12 44V21Z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M12 21 32 32 52 21M32 32V55" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.2"/>
+</svg>
