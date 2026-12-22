@@ -368,3 +368,6 @@ section { padding: 96px 0; }
 .guide-more { columns: 2; column-gap: 32px; }
 @media (max-width: 900px) { .guide-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 620px) { .guide-grid { grid-template-columns: 1fr; } .guide-more { columns: 1; } .guide-cta { grid-template-columns: 1fr; } }
+
+.also-on { margin: 14px 0 0; font-size: .92rem; color: var(--ink-3); }
+.also-on a { color: var(--gold-hi); }
