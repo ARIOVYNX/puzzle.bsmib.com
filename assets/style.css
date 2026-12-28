@@ -392,3 +392,17 @@ section { padding: 96px 0; }
 .trailer:focus-visible { outline: 3px solid #fac954; outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { .trailer-play { transition: none; } }
 @media (max-width: 560px) { .trailer { border-radius: 20px; } .trailer-play { right: 10px; bottom: 10px; padding: 8px 14px 8px 11px; font-size: .85rem; } .trailer-play svg { width: 16px; height: 16px; } }
+
+/* Game page: guides list and questions (FAQ) */
+.guide-links { list-style: none; padding: 0; margin: 0; }
+.guide-links li { break-inside: avoid; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.guide-links a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.guide-links a:hover, .guide-links a:focus-visible { color: var(--glow2, #ffc94d); text-decoration: underline; }
+.faq-list { display: grid; gap: 12px; max-width: 860px; }
+.faq-list details { border: 1px solid var(--line-2); border-radius: 18px; background: rgba(255, 255, 255, .03); padding: 0 22px; }
+.faq-list summary { cursor: pointer; list-style: none; padding: 18px 28px 18px 0; font-weight: 700; color: var(--ink); position: relative; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 1.4rem; line-height: 1; color: var(--glow2, #ffc94d); }
+.faq-list details[open] summary::after { content: "\2212"; }
+.faq-list summary:focus-visible { outline: 2px solid var(--glow2, #ffc94d); outline-offset: 4px; border-radius: 8px; }
+.faq-list details p { margin: 0 0 18px; color: var(--ink-2); }
