@@ -366,8 +366,22 @@ section { padding: 96px 0; }
 .guide-cta p { margin: 0 0 16px; }
 .guide-cta .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .guide-more { columns: 2; column-gap: 32px; }
+/* guides by game: tabs and one shelf per game */
+.guide-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 34px; }
+.guide-tabs a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255, 255, 255, .035); color: var(--ink-2); font-weight: 600; font-size: .95rem; text-decoration: none; transition: border-color .2s, color .2s; }
+.guide-tabs a:hover, .guide-tabs a:focus-visible { border-color: var(--line-2); color: var(--ink); }
+.guide-tabs a[aria-current="page"] { border-color: var(--gold); color: var(--ink); background: rgba(255, 201, 77, .1); }
+.guide-tabs img { border-radius: 6px; }
+.guide-tabs span { color: var(--ink-3); font-weight: 500; font-size: .85rem; }
+section.guide-shelf { margin: 0 0 48px; padding: 0; }
+.guide-shelf .g-game, .guide-one .g-game { display: none; }
+.shelf-head { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; }
+.shelf-head img { border-radius: 12px; }
+.shelf-head h2 { margin: 0; font-size: 1.35rem; }
+.shelf-head p { margin: 2px 0 0; color: var(--ink-3); font-size: .9rem; }
+.shelf-head .btn { margin-left: auto; }
 @media (max-width: 900px) { .guide-grid { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 620px) { .guide-grid { grid-template-columns: 1fr; } .guide-more { columns: 1; } .guide-cta { grid-template-columns: 1fr; } }
+@media (max-width: 620px) { .guide-grid { grid-template-columns: 1fr; } .shelf-head { flex-wrap: wrap; } .shelf-head .btn { margin-left: 0; } .guide-more { columns: 1; } .guide-cta { grid-template-columns: 1fr; } }
 
 /* "Also free to play on" tiles (site.json play_on) */
 .also-card { margin: 22px 0 0; max-width: 520px; }
